@@ -57,4 +57,4 @@ This project draws on real-world experience:
 **Sulagna Sasmal**
 Documentation Engineer and Information Architect
 20 years in enterprise software documentation, mostly in fintech and financial compliance
-[Portfolio](https://sulagnasasmal.github.io/sulagnasasmal-site/) · [GitHub](https://github.com/SulagnaSasmal) · [US Payments Hub](https://sulagnasasmal.github.io/us-payments-hub/)
+[Portfolio](https://sulagnasasmal.com/) · [GitHub](https://github.com/SulagnaSasmal) · [US Payments Hub](https://sulagnasasmal.github.io/us-payments-hub/)
