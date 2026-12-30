@@ -1,6 +1,6 @@
 # PayPlus Enterprise — Administration Guide
 
-**A documentation portfolio project by Sulagna Sasmal — Senior Technical Writer | Documentation Architect**
+**A documentation portfolio project by Sulagna Sasmal — Documentation Engineer and Information Architect**
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-sulagnasasmal.github.io-E8A84C?style=flat-square&logo=githubpages&logoColor=black)](https://sulagnasasmal.github.io/payplus-admin-guide/)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-payplus--admin--guide-181717?style=flat-square&logo=github)](https://github.com/SulagnaSasmal/payplus-admin-guide)
@@ -55,6 +55,6 @@ This project draws on real-world experience:
 ## Author
 
 **Sulagna Sasmal**
-Senior Specialist Technical Writer | Documentation Architect
-19+ years in FinTech, enterprise SaaS, and financial systems documentation
+Documentation Engineer and Information Architect
+20 years in enterprise software documentation, mostly in fintech and financial compliance
 [Portfolio](https://sulagnasasmal.github.io/sulagnasasmal-site/) · [GitHub](https://github.com/SulagnaSasmal) · [US Payments Hub](https://sulagnasasmal.github.io/us-payments-hub/)
